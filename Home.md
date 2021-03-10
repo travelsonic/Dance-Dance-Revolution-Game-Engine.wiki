@@ -1,0 +1,1 @@
+THIS WIKI IS A MESS right nwo ... or rather, very barren... but should be a lot easier to navigate than the actual GitHub repository for the DDR reverse engineering information.  Hold on to your hats!
